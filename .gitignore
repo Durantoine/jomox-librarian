@@ -1,0 +1,10 @@
+# Local settings (folders): never published
+config.json
+
+# Generated files
+*.syx
+!tests/fixtures/*.syx
+*.tmp
+__pycache__/
+.DS_Store
+build/
